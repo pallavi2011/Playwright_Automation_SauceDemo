@@ -21,6 +21,9 @@ class SaucePages:
         self.finish_btn = page.locator("[data-test='finish']")
         self.success_msg = page.locator(".complete-header")
 
+        # Error message locator for negative cases
+        self.error_message = page.locator("[data-test='error']")
+
     def login(self, user, pwd):
         self.page.goto("https://www.saucedemo.com/")
         self.user_input.fill(user)
